@@ -1,0 +1,27 @@
+breed_id,species,name,aliases,region,key_visual_cues,status
+C001,Cattle,Sahiwal,"Montgomery, Lambi Bar",Punjab,"Reddish brown, heavy milking, loose skin",Indigenous
+C002,Cattle,Gir,"Gyr",Gujarat,"Convex forehead (domed), long pendulous ears, red/white mottled",Indigenous
+C003,Cattle,Red Sindhi,,Sindh,"Uniform deep red coat, medium horns",Indigenous
+C004,Cattle,Tharparkar,,Rajasthan,"White to light gray, lyre-shaped horns, hardy",Indigenous
+C005,Cattle,Rathi,,Rajasthan,"Brown with white patches, medium build",Indigenous
+C006,Cattle,Kankrej,,Gujarat,"Silver-gray, powerful build, lyre horns",Indigenous
+C007,Cattle,Hariana,,Haryana,"White/gray, compact, upward horns",Indigenous
+C008,Cattle,Ongole,,Andhra Pradesh,"White, large frame, black switch tail",Indigenous
+C009,Cattle,Deoni,,Maharashtra,"Tricolor (black & white), distinct head markings",Indigenous
+C010,Cattle,Hallikar,,Karnataka,"Dark gray to black, strong draft features",Indigenous
+C011,Cattle,Amritmahal,,Karnataka,"Gray, long body, strong horns",Indigenous
+C012,Cattle,Khillar,,Maharashtra,"White/gray, sharp prominent horns",Indigenous
+C013,Cattle,Vechur,,Kerala,"Dwarf size, short horns, small head",Indigenous
+C014,Cattle,Kangayam,,Tamil Nadu,"Ash-gray, firm body, black muzzle",Indigenous
+C015,Cattle,Siri,,Eastern Himalayas,"Black/brown with white patches, adapted to hills",Indigenous
+C090,Cattle,Crossbred,"HF cross,Jersey cross",Pan-India,"Mixed traits; inconsistent coat patterns; dairy type",Cross
+B001,Buffalo,Murrah,,Haryana,"Jet black, tightly curled horns, high yield",Indigenous
+B002,Buffalo,Mehsana,,Gujarat,"Intermediate between Surti & Murrah, sickle horns",Indigenous
+B003,Buffalo,Nili-Ravi,,Punjab,"Walled eyes, white marks on forehead/tail",Indigenous
+B004,Buffalo,Jaffarabadi,,Gujarat,"Massive body, drooping ears, strong broad horns",Indigenous
+B005,Buffalo,Banni,,Kutch,"Medium horns, robust, migratory traits",Indigenous
+B006,Buffalo,Surti,,Gujarat,"Sickle shaped horns, light coat, medium size",Indigenous
+B007,Buffalo,Pandharpuri,,Maharashtra,"Very long corkscrew horns",Indigenous
+B008,Buffalo,Toda,,Nilgiris,"Brown coat, long hair fringe",Indigenous
+B009,Buffalo,Nagpuri,,Vidarbha,"Long flat horns extending backward",Indigenous
+B090,Buffalo,Crossbred,,Pan-India,"Mixed traits; variable horn shapes/coat",Cross
